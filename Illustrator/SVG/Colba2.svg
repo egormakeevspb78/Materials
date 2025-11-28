@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_2" data-name="Слой_2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 61 259.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #b8b7ba;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="_Слой_1-2" data-name="Слой_1">
+    <path class="cls-1" d="M1.5,1.5v232s1,24.5,29,24.5,29-24.5,29-24.5V1.5H1.5Z"/>
+  </g>
+</svg>
